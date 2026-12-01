@@ -1,24 +1,25 @@
 {
-  "version": "0.5.1",
-  "build": 6,
+  "version": "0.5.2",
+  "build": 7,
   "date": "2026-12-01",
   "important": false,
   "notes": [
+    "Ít bị báo \"máy chủ bận\" hơn: Sao Biển tự thử lại và tự đổi sang mô hình dự phòng",
+    "Câu trả lời bị ngắt giữa chừng: giữ phần đã có, bấm \"Tiếp tục\" để nghe nốt",
     "Biểu tượng mới: sao biển cam san hô trên nền biển xanh",
-    "Mở app là thấy ngay thông báo khi có bản mới",
-    "Bấm \"Cập nhật ngay\": app tự tải, kiểm tra an toàn rồi cài đè, không mất dữ liệu",
-    "Cài đặt › Cập nhật: bật/tắt tự kiểm tra, chỉ tải qua Wi-Fi, số ngày \"Để sau\""
+    "Từ bản này, mở app là thấy ngay thông báo khi có bản mới và cập nhật ngay trong app"
   ],
   "notes_v2": [
-    {"icon": "star", "text": "Biểu tượng mới: sao biển cam san hô trên nền biển xanh"},
-    {"icon": "update", "text": "Mở app là thấy ngay thông báo khi có bản mới"},
-    {"icon": "shield", "text": "Bấm \"Cập nhật ngay\": app tự tải, kiểm tra an toàn rồi cài đè, không mất dữ liệu"},
-    {"icon": "settings", "text": "Cài đặt › Cập nhật: bật/tắt tự kiểm tra, chỉ tải qua Wi-Fi, số ngày \"Để sau\""}
+    {"icon": "fix", "text": "Ít bị báo \"máy chủ bận\" hơn: Sao Biển tự thử lại và tự đổi sang mô hình dự phòng"},
+    {"icon": "voice", "text": "Nói chuyện bằng giọng: khi Google bận, Sao Biển nói \"Chờ Sao Biển chút nhé\" rồi tự thử lại"},
+    {"icon": "star", "text": "Câu trả lời bị ngắt giữa chừng: giữ phần đã có, bấm \"Tiếp tục\" để nghe nốt"},
+    {"icon": "settings", "text": "Cài đặt › Kết nối AI: chọn được mô hình dự phòng (mặc định Sao Biển tự chọn)"},
+    {"icon": "update", "text": "Biểu tượng sao biển mới; có bản mới là báo ngay khi mở app, cập nhật ngay trong app"}
   ],
-  "apk_arm64": "https://github.com/dulichphuquy/sao_bien_ban_cai/raw/main/apk/SaoBien-0.5.1-arm64-v8a.apk",
-  "apk_armv7": "https://github.com/dulichphuquy/sao_bien_ban_cai/raw/main/apk/SaoBien-0.5.1-armeabi-v7a.apk",
-  "sha256_arm64": "53ecce757fb4edbc75d433030c383305d1c800b66d939e6da53be0a215538175",
-  "sha256_armv7": "6dcee764e8df7d86a420ceb3db59f7026d7590a50eeb7a69514c251b1b7f54c6",
-  "size_mb_arm64": 68.6,
+  "apk_arm64": "https://github.com/dulichphuquy/sao_bien_ban_cai/raw/main/apk/SaoBien-0.5.2-arm64-v8a.apk",
+  "apk_armv7": "https://github.com/dulichphuquy/sao_bien_ban_cai/raw/main/apk/SaoBien-0.5.2-armeabi-v7a.apk",
+  "sha256_arm64": "472692c4224630259a5fc1f3a2b0c48266bae6fddcc9259efd27720996531284",
+  "sha256_armv7": "331c35928474a1a41a0948250c66005412e4d5f529bfcf3f6b1a231a0d2eb7e2",
+  "size_mb_arm64": 68.7,
   "size_mb_armv7": 64.1
 }
